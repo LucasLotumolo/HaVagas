@@ -2,9 +2,7 @@ package br.edu.ifsp.scl.ads.prdm.sc3039439.havagas
 
 import android.os.Bundle
 import android.view.View
-import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.view.WindowInsetsCompat
 import android.widget.AdapterView
 import androidx.appcompat.app.AlertDialog
 import br.edu.ifsp.scl.ads.prdm.sc3039439.havagas.databinding.ActivityMainBinding
@@ -103,6 +101,32 @@ class MainActivity : AppCompatActivity() {
                 .setMessage(sb.toString())
                 .setPositiveButton("OK", null)
                 .show()
+        }
+
+        activityMainBinding.limparBt.setOnClickListener {
+            activityMainBinding.nomeCompletoEt.text.clear()
+            activityMainBinding.emailEt.text.clear()
+            activityMainBinding.atualizacoesCb.isChecked = false
+            activityMainBinding.telefoneEt.text.clear()
+            activityMainBinding.residencialRb.isChecked = true
+            activityMainBinding.telefoneCelularCb.isChecked = false
+            activityMainBinding.telefoneCelularEt.text.clear()
+            activityMainBinding.telefoneCelularEt.visibility = View.GONE
+            activityMainBinding.masculinoRb.isChecked = true
+            activityMainBinding.dataNascimentoEt.text.clear()
+            activityMainBinding.formacaoSp.setSelection(0)
+            activityMainBinding.anoFormaturaEt.text.clear()
+            activityMainBinding.anoConclusaoEt.text.clear()
+            activityMainBinding.instituicaoEt.text.clear()
+            activityMainBinding.anoConclusao2Et.text.clear()
+            activityMainBinding.instituicao2Et.text.clear()
+            activityMainBinding.tituloMonografiaEt.text.clear()
+            activityMainBinding.orientadorEt.text.clear()
+            activityMainBinding.descricaoEt.text.clear()
+
+            activityMainBinding.opcoesFundamentalMedioLl.visibility = View.GONE
+            activityMainBinding.opcoesGraduacaoEspecializacaoLl.visibility = View.GONE
+            activityMainBinding.opcoesMestradoDoutoradoLl.visibility = View.GONE
         }
     }
 }
