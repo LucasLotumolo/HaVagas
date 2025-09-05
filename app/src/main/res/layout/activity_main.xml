@@ -230,5 +230,125 @@
 
         </LinearLayout>
 
+        <LinearLayout
+            android:id="@+id/opcoes_graduacao_especializacao_ll"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="5dp"
+            android:layout_margin="5dp"
+            android:orientation="vertical"
+            android:visibility="gone"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/opcoes_fundamental_medio_ll" >
+
+            <EditText
+                android:id="@+id/ano_conclusao_et"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Ano Conclusão"
+                android:inputType="number"
+                android:padding="5dp"
+                android:layout_margin="5dp" />
+
+            <EditText
+                android:id="@+id/instituicao_et"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Instituição"
+                android:inputType="textPersonName"
+                android:padding="5dp"
+                android:layout_margin="5dp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/opcoes_mestrado_doutorado_ll"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="5dp"
+            android:layout_margin="5dp"
+            android:orientation="vertical"
+            android:visibility="gone"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/opcoes_graduacao_especializacao_ll" >
+
+            <EditText
+                android:id="@+id/ano_conclusao2_et"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Ano Conclusão"
+                android:inputType="number"
+                android:padding="5dp"
+                android:layout_margin="5dp" />
+
+            <EditText
+                android:id="@+id/instituicao2_et"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Instituição"
+                android:inputType="textPersonName"
+                android:padding="5dp"
+                android:layout_margin="5dp" />
+
+            <EditText
+                android:id="@+id/titulo_monografia_et"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Título Monografia"
+                android:inputType="textPersonName"
+                android:padding="5dp"
+                android:layout_margin="5dp" />
+
+            <EditText
+                android:id="@+id/orientador_et"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Orientador"
+                android:inputType="textPersonName"
+                android:padding="5dp"
+                android:layout_margin="5dp" />
+
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/descricao_et"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:hint="Digite uma descrição..."
+            android:gravity="top|start"
+            android:inputType="textMultiLine"
+            android:scrollbars="vertical"
+            android:padding="5dp"
+            android:layout_margin="5dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/opcoes_mestrado_doutorado_ll" />
+
+        <Button
+            android:id="@+id/salvar_bt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Salvar"
+            android:padding="5dp"
+            android:layout_margin="5dp"
+            android:backgroundTint="@color/verde_salvar"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/descricao_et" />
+
+        <Button
+            android:id="@+id/limpar_bt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Limpar"
+            android:padding="5dp"
+            android:layout_margin="5dp"
+            android:backgroundTint="@color/vermelho_limpar"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/salvar_bt" />
+
     </androidx.constraintlayout.widget.ConstraintLayout>
 </ScrollView>
