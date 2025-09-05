@@ -5,6 +5,7 @@ import android.view.View
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.WindowInsetsCompat
+import android.widget.AdapterView
 import br.edu.ifsp.scl.ads.prdm.sc3039439.havagas.databinding.ActivityMainBinding
 
 class MainActivity : AppCompatActivity() {
@@ -24,5 +25,32 @@ class MainActivity : AppCompatActivity() {
                     View.GONE
                 }
         }
+
+        activityMainBinding.formacaoSp.onItemSelectedListener =
+            object : AdapterView.OnItemSelectedListener {
+                override fun onItemSelected(
+                    parent: AdapterView<*>?,
+                    view: View?,
+                    position: Int,
+                    id: Long
+                ) {
+                    activityMainBinding.opcoesFundamentalMedioLl.visibility = View.GONE
+                    activityMainBinding.opcoesGraduacaoEspecializacaoLl.visibility = View.GONE
+                    activityMainBinding.opcoesMestradoDoutoradoLl.visibility = View.GONE
+
+                    when (position) {
+                        0, 1 -> activityMainBinding.opcoesFundamentalMedioLl.visibility =
+                            View.VISIBLE
+
+                        2, 3 -> activityMainBinding.opcoesGraduacaoEspecializacaoLl.visibility =
+                            View.VISIBLE
+
+                        4, 5 -> activityMainBinding.opcoesMestradoDoutoradoLl.visibility =
+                            View.VISIBLE
+                    }
+                }
+
+                override fun onNothingSelected(parent: AdapterView<*>?) {}
+            }
     }
 }
