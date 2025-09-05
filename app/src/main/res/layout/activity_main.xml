@@ -34,5 +34,30 @@
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintTop_toBottomOf="@id/ha_vagas_tv" />
 
+        <EditText
+            android:id="@+id/email_et"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="E-mail"
+            android:inputType="textEmailAddress"
+            android:padding="5dp"
+            android:layout_margin="5dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/nome_completo_et" />
+
+        <CheckBox
+            android:id="@+id/atualizacoes_cb"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Deseja receber e-mails com atualizações?"
+            android:padding="5dp"
+            android:layout_margin="5dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/email_et"/>
+
+
+
     </androidx.constraintlayout.widget.ConstraintLayout>
 </ScrollView>
